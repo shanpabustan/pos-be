@@ -1,0 +1,3 @@
+code,name,sku,barcode,base_uom_code,tax_category_code,category_code
+PMIMP1,Imported water 500ml,PMIMP1,4800000999011,PCS,VATABLE,BEV_SOFT
+PMIMP2,Bad row (unknown tax),PMIMP2,,PCS,NO_SUCH_TAX,
